@@ -1,0 +1,7 @@
+{
+  "version": "1.1.0",
+  "debug": false,
+  "language": "ru",
+  "max_retries": 3,
+  "timeout": 30
+}
