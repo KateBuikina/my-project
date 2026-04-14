@@ -1,0 +1,5 @@
+*.log
+*.tmp
+__pychache__/
+.env
+build/
